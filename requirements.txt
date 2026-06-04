@@ -1,0 +1,22 @@
+# Core data / modeling
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+joblib
+
+# Explainability
+shap
+
+# Bayesian inference
+pymc
+arviz
+
+# Class imbalance
+imbalanced-learn
+
+# Notebooks & visualization
+jupyter
+matplotlib
+seaborn
